@@ -44,10 +44,16 @@ const Navbar = () => {
                   Plates Diamensions
                 </Link>
                 <Link
-                  href="#location"
+                  href="#testimonials"
                   className="text-white hover:text-gray-900 px-3 py-2 rounded-md text-base font-semibold transition-colors duration-300 hover:bg-white/10"
                 >
-                  Location
+                  Testimonials
+                </Link>
+                <Link
+                  href="#faq"
+                  className="text-white hover:text-gray-900 px-3 py-2 rounded-md text-base font-semibold transition-colors duration-300 hover:bg-white/10"
+                >
+                  FAQ
                 </Link>
               </div>
             </div>
@@ -126,52 +132,52 @@ const Navbar = () => {
         <div className="relative py-2">
           <div className="flex animate-marquee whitespace-nowrap">
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
             <span className="text-white font-bold text-lg mx-8">
-              15% offer on first order
+              1-Day Delivery All Over India
             </span>
           </div>
         </div>

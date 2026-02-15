@@ -73,18 +73,42 @@ export default function Page() {
   return (
     <main className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 py-6 lg:py-12">
       <div className="containerr mx-auto px-4">
+
+
         {/* Hero Section */}
-        <div className="text-center mb-8 lg:mb-16">
+        {/* <div className="text-center mb-8 lg:mb-16">
           <h1 className="text-2xl sm:text-3xl lg:text-5xl font-bold text-gray-900 mb-2 lg:mb-4">
             HSRP Number Plate <span className="text-yellow-500">Sales</span>
           </h1>
           <p className="text-sm sm:text-base lg:text-xl text-gray-600 max-w-2xl mx-auto">
             Premium aluminium HSRP number plates with tamper-proof security locks and quick delivery.
           </p>
-        </div>
+        </div> */}
+
+
+
+          {/* Section Header */}
+          <div className="text-center mb-14">
+            <h2 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4 tracking-tight">
+              HSRP{" "}
+              <span className="text-amber-500 relative">
+                Number Plate 
+                <svg className="absolute -bottom-1 left-0 w-full" height="6" viewBox="0 0 200 6" fill="none">
+                  <path d="M0 3 Q50 0 100 3 Q150 6 200 3" stroke="#F59E0B" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+                </svg>
+              </span>{" "}
+               Sales
+            </h2>
+            <p className="text-gray-500 text-lg max-w-xl mx-auto leading-relaxed">
+            Premium aluminium HSRP number plates with tamper-proof security locks and quick delivery.
+            </p>
+          </div>
+
+
+
 
         {/* Cards Grid - 2 columns on mobile, 3 on desktop */}
-        <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-8">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-8" >
           {cardsData.map((card, index) => (
             <Cards
               key={index}

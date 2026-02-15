@@ -11,14 +11,41 @@ export default function DimensionsSection() {
   return (
     <section id="platesdimensions" className="py-16 px-4 bg-gray-50">
       <div className="max-w-5xl mx-auto text-center">
-        <h2 className="text-3xl font-bold text-gray-900 mb-4">
+        {/* <h2 className="text-3xl font-bold text-gray-900 mb-4">
           Number Plate Dimensions (HSRP)
         </h2>
         <p className="text-gray-600 max-w-2xl mx-auto mb-10 leading-relaxed">
           Standard HSRP dimensions as specified
           by the Ministry of Road Transport and Highways, India. Sizes vary by
           vehicle category.
-        </p>
+        </p> */}
+
+
+          <div className="text-center mb-14">
+            <h2 className="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-4 tracking-tight">
+              Number Plate {" "}
+              <span className="text-amber-500 relative">
+                Dimensions
+                <svg className="absolute -bottom-1 left-0 w-full" height="6" viewBox="0 0 200 6" fill="none">
+                  <path d="M0 3 Q50 0 100 3 Q150 6 200 3" stroke="#F59E0B" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+                </svg>
+              </span>{" "}
+                (HSRP)
+            </h2>
+            <p className="text-gray-500 text-sm max-w-xl mx-auto leading-relaxed">
+              Standard HSRP dimensions as specified
+              by the Ministry of Road Transport and Highways, India. Sizes vary by
+              vehicle category.
+            </p>
+          </div>
+
+
+
+
+
+
+
+
 
         <div className="bg-white rounded-2xl shadow-md overflow-hidden">
           <table className="w-full text-left border-collapse">

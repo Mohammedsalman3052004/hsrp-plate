@@ -100,7 +100,7 @@ export default function BookingForm() {
     }
 
     // Replace with your Google Apps Script URL
-    const url = "https://script.google.com/macros/s/AKfycbxxTEQpHR9cF9OgJyp-M_8Kc-LZ3XxgVwoHpahBTuZXrBYbN9zCf3cbAa1YNogDW_Wjwg/exec";
+    const url = "https://script.google.com/macros/s/AKfycbwNmAshYrLfW3vpKit6jmizIRU21-f7GrdHEjtFBoMxcilZIw5aL0zEs9YoicZ5Hm8t/exec";
 
     // Build payload step by step for better debugging
     let payload = `Name=${encodeURIComponent(formData.name)}&MobileNumber=${encodeURIComponent(formData.mobile)}`;
